@@ -1,0 +1,5 @@
+com\urbanride\payment\repository\PaymentRepository.class
+com\urbanride\payment\entity\Payment.class
+com\urbanride\payment\entity\Payment$PaymentBuilder.class
+com\urbanride\payment\PaymentApplication.class
+com\urbanride\payment\controller\PaymentController.class

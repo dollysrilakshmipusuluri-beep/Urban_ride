@@ -1,0 +1,9 @@
+com\urbanride\driver\config\DataSeeder.class
+com\urbanride\driver\DriverApplication.class
+com\urbanride\driver\controller\DriverController.class
+com\urbanride\driver\repository\DriverRepository.class
+com\urbanride\driver\entity\Driver.class
+com\urbanride\driver\repository\VehicleRepository.class
+com\urbanride\driver\entity\Driver$DriverBuilder.class
+com\urbanride\driver\entity\Vehicle.class
+com\urbanride\driver\entity\Vehicle$VehicleBuilder.class
