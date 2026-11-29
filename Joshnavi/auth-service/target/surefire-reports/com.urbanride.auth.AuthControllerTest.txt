@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.urbanride.auth.AuthControllerTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 14.15 s -- in com.urbanride.auth.AuthControllerTest

@@ -1,0 +1,4 @@
+META-INF\com.urbanride\auth-service\1.0.0\mappings\auth\HealthContract.json
+META-INF\com.urbanride\auth-service\1.0.0\contracts\auth\HealthContract.yml
+META-INF\com.urbanride\auth-service\1.0.0\contracts\auth\SignInContract.yml
+META-INF\com.urbanride\auth-service\1.0.0\mappings\auth\SignInContract.json

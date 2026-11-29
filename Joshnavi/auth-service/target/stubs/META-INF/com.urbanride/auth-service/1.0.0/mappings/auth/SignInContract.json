@@ -1,0 +1,26 @@
+{
+  "id" : "04f061e8-564b-4ed8-a3b2-77cbbc9bdd09",
+  "request" : {
+    "urlPath" : "/api/auth/login",
+    "method" : "POST",
+    "headers" : {
+      "Content-Type" : {
+        "equalTo" : "application/json"
+      }
+    },
+    "bodyPatterns" : [ {
+      "matchesJsonPath" : "$[?(@.['email'] == 'rider@urbanride.com')]"
+    }, {
+      "matchesJsonPath" : "$[?(@.['password'] == '12345')]"
+    } ]
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "{\"token\":\"sample-token-string\",\"message\":\"Login successful\"}",
+    "headers" : {
+      "Content-Type" : "application/json"
+    },
+    "transformers" : [ "response-template", "spring-cloud-contract" ]
+  },
+  "uuid" : "04f061e8-564b-4ed8-a3b2-77cbbc9bdd09"
+}

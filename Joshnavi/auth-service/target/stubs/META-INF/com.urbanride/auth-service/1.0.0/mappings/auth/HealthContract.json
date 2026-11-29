@@ -1,0 +1,16 @@
+{
+  "id" : "748de22b-83ae-420b-a5ff-0e25320eb5ca",
+  "request" : {
+    "urlPath" : "/api/auth/health",
+    "method" : "GET"
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "{\"status\":\"UP\",\"service\":\"AUTH-SERVICE\"}",
+    "headers" : {
+      "Content-Type" : "application/json"
+    },
+    "transformers" : [ "response-template", "spring-cloud-contract" ]
+  },
+  "uuid" : "748de22b-83ae-420b-a5ff-0e25320eb5ca"
+}

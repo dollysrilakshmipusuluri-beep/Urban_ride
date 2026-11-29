@@ -1,0 +1,21 @@
+# Contract 2: sign-in returns a JWT
+request:
+  method: POST
+  url: /api/auth/login
+  headers:
+    Content-Type: application/json
+  body:
+    email: "rider@urbanride.com"
+    password: "12345"
+response:
+  status: 200
+  headers:
+    Content-Type: "application/json"
+  body:
+    token: "sample-token-string"
+    message: "Login successful"
+  matchers:
+    body:
+      - path: $.token
+        type: by_regex
+        value: ".+"

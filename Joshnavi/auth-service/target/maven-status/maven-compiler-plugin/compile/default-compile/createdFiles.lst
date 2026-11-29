@@ -1,0 +1,10 @@
+com\urbanride\auth\entity\User$UserBuilder.class
+com\urbanride\auth\service\AuthService.class
+com\urbanride\auth\enums\Role.class
+com\urbanride\auth\controller\AuthController.class
+com\urbanride\auth\config\DataSeeder.class
+com\urbanride\auth\repository\UserRepository.class
+com\urbanride\auth\security\JwtUtil.class
+com\urbanride\auth\AuthApplication.class
+com\urbanride\auth\entity\User.class
+com\urbanride\auth\security\SecurityConfig.class

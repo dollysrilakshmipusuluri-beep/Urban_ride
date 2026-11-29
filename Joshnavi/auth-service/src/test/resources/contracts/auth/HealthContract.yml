@@ -1,0 +1,11 @@
+# Contract 1: health check
+request:
+  method: GET
+  url: /api/auth/health
+response:
+  status: 200
+  headers:
+    Content-Type: "application/json"
+  body:
+    status: "UP"
+    service: "AUTH-SERVICE"
